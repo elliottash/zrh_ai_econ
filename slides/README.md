@@ -15,5 +15,4 @@ AI & Applied Economics.
 | `07-building-research-software-with-ai.pdf` | Building research software with AI — Fabian Roeben |
 | `08-training-llms.pdf` | Running LLMs for economic experiments — Felix Drinkall |
 
-Additional lecture PDFs will be added after the instructors release final
-versions.
+Video recordings are linked in the [repository README](../README.md#lectures).
